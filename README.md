@@ -1,0 +1,2 @@
+# ozenews
+clone do tabnews
